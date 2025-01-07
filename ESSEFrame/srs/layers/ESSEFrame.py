@@ -354,7 +354,7 @@ class HeteroAttentionAggregationLayer(nn.Module):
         return feats
 
 
-class KnowledgeGraphEmbeddingLayer(nn.Module):
+class HGraphEmbeddingLayer(nn.Module):
     def __init__(
         self,
         knowledge_graph,
@@ -413,7 +413,7 @@ class ESSEFrame(nn.Module):
             th.arange(num_items, dtype=th.long), requires_grad=False
         )
         self.knowledge_graph = knowledge_graph
-        self.KGE_layer = KnowledgeGraphEmbeddingLayer(
+        self.KGE_layer = HGraphEmbeddingLayer(
             knowledge_graph,
             embedding_dim,
             num_layers,

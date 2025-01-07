@@ -13,3 +13,5 @@ start_counter=0
 ordered_features_tensor=[]
 
 month2KCluaster={}
+
+click_times=[]

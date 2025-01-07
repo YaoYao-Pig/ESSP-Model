@@ -19,7 +19,7 @@ class GlobalPopularityLayer(nn.Module):
         self.global_seqs=self.get_global_seq()
 
     def get_global_seq():
-         global_seqs = []
+        global_seqs = []
         # 对每个时间步进行处理
         for t in range(max_len):
             time_step_items = []
